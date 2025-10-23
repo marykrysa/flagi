@@ -1,0 +1,88 @@
+.xxxx {
+    width: 100vw;
+    height: 1000vh;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    &--aaaaa {
+        width: 500px;
+        height: 500px;
+        background-color: black;
+    }
+
+}
+.xxxxx {
+    width: 100vw;
+    height: 100vh;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    &--aaaaa {
+        width: 500px;
+        height: 500px;
+        background-color: red;
+    }
+
+}
+.xxxxxx {
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    &--aaaaa {
+        width: 500px;
+        height: 500px;
+        background-color: yellow;
+    }
+
+}
+
+
+.yyyy {
+    width: 100vw;
+    height: 1000vh;
+    background-color: violet;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    flex-direction: column;
+    &--aaaaa {
+        width: 500px;
+        height: 500px;
+        background-color: black;
+    }
+
+}
+.yyyyy {
+    width: 100vw;
+    height: 100vh;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-direction: column;
+    &--aaaaa {
+        width: 500px;
+        height: 500px;
+        background-color: yellow;
+    }
+
+}
+.yyyyyy {
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+    &--aaaaa {
+        width: 500px;
+        height: 500px;
+        background-color: red;
+    }
+}

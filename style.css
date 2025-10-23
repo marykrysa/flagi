@@ -1,0 +1,92 @@
+.xxxx {
+    width: 100vw;
+    height: 5vh;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+.xxxx__aaaaa {
+    width: 500px;
+    height: 50px;
+    background-color: black;
+}
+.xxxxx {
+    width: 100vw;
+    height: 5vh;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.xxxxx__aaaaa {
+    width: 500px;
+    height: 50px;
+    background-color: red;
+}
+.xxxxxx {
+    width: 100vw;
+    height: 5vh;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.xxxxxx__aaaaa {
+    width: 500px;
+    height: 50px;
+    background-color: yellow;
+}
+
+
+.puste {
+    width: 100vw;
+    height: 5vh;
+    background-color: violet;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+}
+
+.yyyy {
+    width: 100vw;
+    height: 5vh;
+    background-color: violet;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.yyyy__aaaaa {
+    width: 500px;
+    height: 50px;
+    background-color: black;
+}
+.yyyyy {
+    width: 100vw;
+    height: 5vh;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-direction: column;
+}
+.yyyyy__aaaaa {
+    width: 500px;
+    height: 50px;
+    background-color: yellow;
+}
+.yyyyyy {
+    width: 100vw;
+    height: 5vh;
+    background-color: violet;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+}
+.yyyyyy__aaaaa {
+    width: 500px;
+    height: 50px;
+    background-color: red;
+}
